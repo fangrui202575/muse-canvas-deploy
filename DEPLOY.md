@@ -1,4 +1,4 @@
-# MuseCanvas 部署说明 · 0.23.3
+# MuseCanvas Windows 部署说明 · 0.23.7
 
 本版是完整安装包，不依赖旧包。只使用 manifest 指定的 Release 成品，不从源码临时拼装。
 
@@ -7,7 +7,7 @@
 1. 确认 Windows 10/11 x64、Chrome/Edge、目标盘至少 5 GB 空间。先确认程序路径、数据路径、实际 Windows 使用者；不希望占 C 盘时两个路径都显式指定。
 2. 检查 3000 / 17371 / 17372 / 17373 / 18610 / 18611 / 19210 是否占用，不擅自结束其他进程。日常启动必须在目标用户的交互桌面中，SSH/WMI 会话 0 不是可见登录桌面。
 3. 浏览器能访问 muse.ai 只算初步检查；最终以生成池自己的登录浏览器和额度查询为准。代理程序在运行不代表池子走代理。不得替用户修改代理、安全设置、密钥或 Cookie。
-4. 语音模型已随包包含（faster-whisper-small），验收时真录一句中文验证转写可用。
+4. 语音转文字所需模型已随基础包包含，验收时录一句中文验证转写。千问声音复刻是可选功能，由用户在画布配音面板查看适合本机的版本，从网盘下载全部分卷后选中文件安装。
 5. 选 Claude 或 API Agent 时需要 Claude Code 命令行：打开 Agent 的模型页，点顶部「一键安装」即可（约 160 MB，下载官方程序并校验签名，国内网络就能装）。不要用 npm 另装一份。Codex 运行时已包含。
 6. 豆包是可选功能：用户想用时，在流量池页面点「登录豆包」亲自登录一次，不要替用户操作账号；豆包弹出人机验证时，也只能由用户本人完成，不得代为操作。
 7. 模型调用、生成测试要先取得用户同意。未授权消费则记录“未测试”，不能偷偷验证。
@@ -19,7 +19,7 @@
 3. 解压到独立临时目录，不覆盖旧安装。zip 里只有一个顶层文件夹 `MuseCanvas-<版本>`，下面的命令要在这个文件夹里执行，路径和账号须换成真实选择：
 
    ```powershell
-   powershell -ExecutionPolicy Bypass -File .\Install.ps1 -Destination 'E:\MuseCanvas' -DataDirectory 'E:\MuseCanvasData' -ForUser '14561'
+   powershell -ExecutionPolicy Bypass -File .\Install.ps1 -Destination 'D:\Apps\MuseCanvas' -DataDirectory 'D:\MuseCanvasData' -ForUser $env:USERNAME
    ```
 
    `Install.ps1` 不带参数时默认路径仍在 C 盘，不要省略用户已经指定的路径（双击安装会让用户选盘）。加 `-AutoStart` 可注册名为 MuseCanvas、绑定该使用者的交互式登录任务。
@@ -32,7 +32,7 @@
 目标使用者在自己的桌面双击快捷方式，或在该桌面会话执行：
 
 ```powershell
-powershell -ExecutionPolicy Bypass -File 'E:\MuseCanvas\scripts\Manage.ps1' -Action Start
+powershell -ExecutionPolicy Bypass -File 'D:\Apps\MuseCanvas\scripts\Manage.ps1' -Action Start
 ```
 
 会话 0 警告出现时改用桌面启动，登录窗口不可见不要反复重装。状态/停止分别用 `-Action Status` / `-Action Stop`，数据保留。

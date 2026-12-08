@@ -1,22 +1,24 @@
 {
   "components": {
     "agent": "canvas-agent 0.6.0 custom build, V8 bytecode, bundled Node v24.18.0, Codex 0.166.0",
-    "models": "faster-whisper-small speech model weights included",
-    "pool": "螺旋池 Spiral Pool (MusePool.exe, Nuitka-compiled modules, PyInstaller bundle), Doubao provider; MuseProtocol.exe (new interface, direct connection)",
-    "services": "merge export + Claude history service, web static service, license service with signed one-click update (bytecode)",
+    "models": "Includes faster-whisper-small and SenseVoice Small for speech transcription.",
+    "pool": "螺旋池 Spiral Pool (MusePool.exe, Nuitka-compiled modules, PyInstaller bundle), Doubao provider",
+    "services": "merge export + Claude history service, web static service, license service (bytecode)",
     "tools": "FFmpeg 8.1 (GPL build, source and build scripts in the same Release)",
-    "web": "infinite-canvas 0.23.3 (built frontend, custom build)"
+    "web": "infinite-canvas 0.23.7 built frontend",
+    "publisher": "MusePublisher with portable Python and CreatorHub video adapters; no accounts or browser binary",
+    "tts": "Optional voice component, downloaded separately"
   },
   "dataDir": "recorded per install in instance.json (wizard default: MuseCanvasData on the same drive)",
   "defaultInstallDir": "chosen at install time (wizard lists drives, recommends the non-system drive with the most free space)",
   "name": "MuseCanvas",
-  "notes": "No accounts, keys or user data included. Third-party components ship under their own licenses (see licenses/ inside the package).",
+  "notes": "Speech transcription included. Voice cloning is available from the audio panel.",
   "package": {
-    "file": "MuseCanvas-0.23.3.zip",
-    "sizeBytes": 977001741,
-    "sha256": "ff3c337ccc43946e1dd72b44e05343aa04dd6fe30c17d0cc94b22160e733de3d",
-    "url": "https://github.com/fangrui202575/muse-canvas-deploy/releases/download/v0.23.3/MuseCanvas-0.23.3.zip",
-    "layout": "one top-level folder MuseCanvas-0.23.3/; run 双击安装.bat inside it"
+    "file": "MuseCanvas-0.23.7.zip",
+    "sizeBytes": 1412358695,
+    "sha256": "1b4c5482be74f3815b3e4ee7296d37c887cf3cf5e03b0f8c975cbe9c892cbff2",
+    "url": "https://github.com/fangrui202575/muse-canvas-deploy/releases/download/v0.23.7/MuseCanvas-0.23.7.zip",
+    "layout": "one top-level folder MuseCanvas-0.23.7/; run 双击安装.bat inside it"
   },
   "platform": "windows-x64",
   "ports": {
@@ -24,11 +26,13 @@
     "cdp": 19210,
     "export": 17372,
     "pool": 18610,
-    "protocol": 18611,
     "web": 3000,
-    "license": 17373
+    "license": 17373,
+    "publisher": 18612,
+    "tts": 18613,
+    "protocol": 18611
   },
-  "version": "0.23.3",
+  "version": "0.23.7",
   "validation": "Automated, install, upgrade and signed-package tests passed; real-account generation is for the user to verify.",
   "apiFormats": [
     "anthropic",
