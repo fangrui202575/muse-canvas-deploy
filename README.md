@@ -12,7 +12,7 @@ QQ 技术交流群：**2166068238**（进群备注「AI时代」）
 
 [ai.fylmlgsb.xyz](https://ai.fylmlgsb.xyz)
 
-**最新版：Windows 0.23.7**，[点这里下载](https://github.com/fangrui202575/muse-canvas-deploy/releases/latest/download/MuseCanvas-0.23.7.zip)。全新安装和覆盖升级用同一个包，不需要先装旧版，画布、账号和素材都会保留。更新内容见 [Release 说明](https://github.com/fangrui202575/muse-canvas-deploy/releases/tag/v0.23.7)。
+**最新版：Windows 0.23.7 修复版（12 月 9 日）**，[点这里下载](https://github.com/fangrui202575/muse-canvas-deploy/releases/latest/download/MuseCanvas-0.23.7-fix1.zip)。全新安装和覆盖升级用同一个包，不需要先装旧版，画布、账号和素材都会保留。更新内容见 [Release 说明](https://github.com/fangrui202575/muse-canvas-deploy/releases/tag/v0.23.7-fix1)。
 
 **升级前：** 关掉画布网页，重启一次电脑，再双击安装。安装失败时，先卸载旧版（选保留数据），再安装。
 
