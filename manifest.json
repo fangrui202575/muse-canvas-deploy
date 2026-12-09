@@ -14,10 +14,10 @@
   "name": "MuseCanvas",
   "notes": "Speech transcription included. Voice cloning is available from the audio panel.",
   "package": {
-    "file": "MuseCanvas-0.23.7-fix1.zip",
-    "sizeBytes": 1412390161,
-    "sha256": "845c80814ba5e4a393f07f07dac50dce5f27bb2abcff3952ba7b4406f0d1ca4f",
-    "url": "https://github.com/fangrui202575/muse-canvas-deploy/releases/download/v0.23.7-fix1/MuseCanvas-0.23.7-fix1.zip",
+    "file": "MuseCanvas-0.23.7-fix2.zip",
+    "sizeBytes": 1412394369,
+    "sha256": "555df3da5ad4e884886d3db965f558c31d27e45b7c7cfbba43ab8168e4a20380",
+    "url": "https://github.com/fangrui202575/muse-canvas-deploy/releases/download/v0.23.7-fix2/MuseCanvas-0.23.7-fix2.zip",
     "layout": "one top-level folder MuseCanvas-0.23.7/; run 双击安装.bat inside it"
   },
   "platform": "windows-x64",
